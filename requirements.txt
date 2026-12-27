@@ -1,0 +1,15 @@
+# Prétraitement & évaluation (déjà utilisables tels quels)
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+
+# Modèles Deep Learning (nécessaires pour src/models.py, src/train.py)
+# Installez l'un des deux selon votre préférence / disponibilité GPU :
+tensorflow>=2.15
+# torch>=2.2        # si vous préférez ré-écrire les modèles en PyTorch
+
+# Web/API (section 9.4 du cahier des charges, optionnel — étape suivante)
+fastapi>=0.110
+uvicorn>=0.29
